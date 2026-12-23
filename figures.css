@@ -1,0 +1,18 @@
+.fig{display:block;width:100%;height:auto;overflow:hidden}
+.fig polyline,.fig line,.fig path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fig .b{stroke-width:7}.fig .b.a{stroke-width:5.5}.fig .b.tr{stroke-width:11}
+.fig .near .b,.fig .near .w5,.fig .near .w8,.fig .near .w9,.fig .near .w12{stroke:var(--fig)}
+.fig .far .b{stroke:var(--fig2)}
+.fig .near .h,.fig .near .hd{fill:var(--fig)}.fig .far .h{fill:var(--fig2)}
+.fig .nose{fill:var(--stage)}
+.fig .w5{stroke-width:8}.fig .w8{stroke-width:16}.fig .w9{stroke-width:17}.fig .w12{stroke-width:30}
+.fig .near .thumb{stroke:var(--thumb);stroke-width:8.5}
+.fig .near .fs{fill:var(--fig);stroke:var(--fig);stroke-width:4}.fig .far .fs{fill:var(--fig2);stroke:var(--fig2);stroke-width:4}
+.fig .kn{stroke:var(--stage);stroke-width:1.6}
+.fig .gr{fill:var(--floor)}
+.fig .fp{fill:var(--prop)}.fig .fl{stroke:var(--prop);stroke-width:3.5}.fig .fo{fill:none;stroke:var(--prop);stroke-width:3.5}
+.fig .fm{fill:var(--prop)}.fig .fd{stroke:var(--prop);stroke-width:3;stroke-dasharray:9 8}
+.fig .fc{fill:var(--obj)}.fig .fk{fill:var(--stage)}.fig .fq{fill:var(--prop)}.fig .fz{stroke:var(--obj);stroke-width:8}
+.fig .ftw{fill:var(--obj)}.fig .ft{stroke:var(--obj);stroke-width:4}
+.fig .fb{stroke:var(--band,#f07a1c);stroke-width:3.2}.fig .fr{fill:none;stroke:var(--band,#f07a1c);stroke-width:3.2}
+.fig .fa{fill:var(--band,#f07a1c)}.fig .fw{stroke:var(--band,#f07a1c);stroke-width:3}
